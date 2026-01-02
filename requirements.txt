@@ -1,0 +1,30 @@
+# Core Python
+numpy
+pandas
+
+# Deep Learning
+torch
+torchvision
+torchaudio
+
+# NLP & Transformers
+transformers
+sentence-transformers
+
+# PDF processing
+PyPDF2
+pdfplumber
+
+# Vector Search
+faiss-cpu
+
+# Text processing
+nltk
+regex
+
+# Web UI
+streamlit
+
+# Utilities
+tqdm
+scikit-learn
